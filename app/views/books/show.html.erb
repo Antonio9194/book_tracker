@@ -1,0 +1,17 @@
+<div class="container mt-4">
+  <div class="mb-4 mx-5 back-button">
+    <%= link_to "Back to Books", root_path %>
+  </div>
+  <div class="card mt-4 mb-4 rounded-4 mx-auto book-card">
+    <div class="card-body">
+      <p><strong>Title:</strong> <%= @book.title %></p>
+      <p><strong>Author:</strong> <%= @book.author %></p>
+      <p><strong>Rating:</strong> <%= @book.rating %></p>
+      <p><strong>Notes:</strong> <%= @book.notes %></p>
+      <p><strong>Finished On:</strong> <%= @book.finished_on %></p>
+    </div>
+  </div>
+  <div class="mt-4 mx-auto edit-button">
+    <h6><%= link_to "Edit", edit_book_path(@book) %></h6>
+  </div>
+</div>

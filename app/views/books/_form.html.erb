@@ -1,0 +1,12 @@
+<div class="card mb-4 mt-4 mx-auto form">
+  <div class="card-body">
+    <%= simple_form_for @book do |f| %>
+      <%= f.input :author %>
+      <%= f.input :title %>
+      <%= f.input :finished_on %>
+      <%= f.input :notes %>
+      <%= f.input :rating %>
+      <%= f.button :submit, class: "form-btn" %>
+    <% end %>
+  </div>
+</div>

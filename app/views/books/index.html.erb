@@ -1,0 +1,30 @@
+<div class="container mt-4">
+  <h1>My Books</h1>
+  <div class="mb-4 mx-5 new-book-button">
+    <%= link_to "Add Book", new_book_path %>
+  </div>
+  <div class="container">
+    <div class="row">
+      <% @books.each do |book| %>åç
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm book-card">
+            <div class="card-body">
+              <h5 class="card-title"><%= book.title %></h5>
+              <p><strong>Author:</strong> <%= book.author %></p>
+              <p><strong>Rating:</strong> <%= book.rating %></p>
+              <p><strong>Finished:</strong> <%= book.finished_on %></p>
+              <div class="mt-3">
+                <%= link_to "Show", book_path(book), class: "btn btn-sm btn-outline-primary" %>
+                <%= link_to "Edit", edit_book_path(book), class: "btn btn-sm btn-outline-secondary" %>
+                <%= link_to "Delete",
+                  book_path(book),
+                  data: { turbo_method: :delete, turbo_confirm: "Delete this book?" },
+                  class: "btn btn-sm btn-outline-danger" %>
+              </div>
+            </div>
+          </div>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</div>

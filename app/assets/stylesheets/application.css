@@ -1,0 +1,54 @@
+/* Index */
+.new-book-button a {
+  background-color: white;
+  border: solid 2px silver;
+  padding: 0.5rem;
+  border-radius: 12px;
+  text-decoration: none;
+  color: black;
+}
+
+/* Book show */
+.book-card {
+  max-width: 500px;
+  background: linear-gradient(135deg, #ffffff, #fffff9, gold);
+  border: solid 2px silver;
+}
+
+.edit-button {
+  max-width: 500px;
+}
+
+.back-button a,
+.edit-button a,
+.form-btn {
+  background-color: white;
+  border: solid 2px silver;
+  padding: 0.5rem;
+  border-radius: 12px;
+  text-decoration: none;
+  color: black;
+}
+
+.back-button a:hover,
+.edit-button a:hover,
+.form-btn:hover,
+.new-book-button a:hover {
+  background: linear-gradient(135deg, #ffffff, #fffff9, gold);
+}
+
+/* New Book */
+
+.form {
+  max-width: 500px;
+  background: linear-gradient(135deg, #ffffff, #fffff9, gold);
+  border: solid 2px silver;
+  border-radius: 12px;
+}
+
+.form input,
+.form textarea {
+  margin-bottom: 4px;
+  border-radius: 12px;
+  border: solid 2px silver;
+}
